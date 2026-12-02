@@ -24,7 +24,7 @@ if (!template.includes('<div id="root"></div>')) {
 const homeDescription =
   'spyglee helps small and mid-sized businesses save time and cut manual work through custom software, Microsoft 365, automation, and AI solutions.';
 const ledgerDescription =
-  'Ledger is a personal finance app for income, expenses, budgets, on-device receipt scanning, and the prices of things you buy.';
+  'Ledger is a personal finance app for income, expenses, budgets, on-device receipt scanning, and the prices of things you buy, synced privately through your own iCloud.';
 
 const ledgerSchema = {
   '@context': 'https://schema.org',

@@ -90,9 +90,9 @@ export const messages = {
     'peasy.f3': 'Attendance tracking',
     'peasy.f4': 'Real-time sync across members',
     'ledger.label': 'Personal finance app',
-    'ledger.title': 'Spendings, incomes, budgets, and receipts, kept privately on your device only.',
+    'ledger.title': 'Spendings, incomes, budgets, and receipts, kept privately on your devices and in your own iCloud.',
     'ledger.text':
-      'Ledger helps people record income and expenses across accounts, set monthly budgets, plan recurring payments and group spendings into collections. Scanning a receipt reads bought items on your device, so the prices of things you buy can be compared over time.',
+      'Ledger helps people record income and expenses across accounts, set monthly budgets, plan recurring payments and group spendings into collections. Scanning a receipt reads bought items on your device, so the prices of things you buy can be compared over time. Everything syncs between your iPhone and iPad through your private iCloud.',
     'ledger.f1': 'Spendings, incomes, and budgets',
     'ledger.f2': 'On-device receipt scanning',
     'ledger.f3': 'Price history over time',
@@ -167,19 +167,19 @@ export const messages = {
     'cta.title':
       'Bring us an idea, a workflow, or a system that needs to grow without compromising security or privacy.',
 
-    'ledger.metaTitle': 'Ledger — Personal finance, kept privately on your device only | spyglee',
+    'ledger.metaTitle': 'Ledger — Personal finance, kept privately on your devices | spyglee',
     'ledger.metaDescription':
-      'Ledger is a personal finance app for income, expenses, budgets, on-device receipt scanning, and the prices of things you buy.',
+      'Ledger is a personal finance app for income, expenses, budgets, on-device receipt scanning, and the prices of things you buy, synced privately through your own iCloud.',
     'ledger.eyebrow': 'Personal finance',
     'ledger.lead':
-      'Ledger records income and expenses, plans what repeats, and shows what the things you buy actually cost. A receipt is read on the phone, and the transactions stay there.',
+      'Ledger records income and expenses, plans what repeats, and shows what the things you buy actually cost. A receipt is read on the phone, and the transactions stay with you, synced only through your own iCloud.',
     'ledger.screensEyebrow': 'Screens',
     'ledger.screensTitle': 'Why ledger.',
     'ledger.why.eyebrow': 'The difference',
     'ledger.why.title': 'What other budgeting apps give up.',
     'ledger.why.privacy.title': 'Total privacy',
     'ledger.why.privacy.text':
-      'Transactions stay on the device. There is no copy sitting on a server. Ledger can lock with biometrics and blur when you leave it, and you can export a CSV whenever you want your own copy.',
+      'Transactions stay on your devices and in your own private iCloud, which keeps them in sync. There is no copy on a spyglee server, and we cannot see them. Ledger can lock with biometrics and blur when you leave it, and you can export a CSV whenever you want your own copy.',
     'ledger.why.design.title': 'Clean, and still complete',
     'ledger.why.design.text':
       'The month is one chart, with the balance in the middle. Accounts, budgets, planned payments, and receipt prices are there without a crowded screen.',
@@ -214,7 +214,7 @@ export const messages = {
       'Record spendings, incomes, and transfers between your accounts. Categories keep each entry in place, search finds it later, and collections group a trip or any set of transactions.',
     'ledger.feature.receipts.title': 'Bought items, read on your device',
     'ledger.feature.receipts.text':
-      'Photograph a receipt, or share a photo into Ledger. On-device recognition reads the merchant, date, total, and each bought item. That reading stays on the phone.',
+      'Photograph a receipt, or share a photo into Ledger. On-device recognition reads the merchant, date, total, and each bought item. Nothing is sent away to be read.',
     'ledger.feature.budgets.title': 'Budgets and planned payments',
     'ledger.feature.budgets.text':
       'Set a general monthly limit and a limit for each category. Ledger notifies you when spending reaches the line. Planned payments repeat on their own when they come due.',
@@ -223,7 +223,7 @@ export const messages = {
       'Bought items from receipts become a price history. Personal inflation is the average change in the things you buy often, from the first purchases to the latest.',
     'ledger.feature.privacy.title': 'Private by default',
     'ledger.feature.privacy.text':
-      'Your spendings stay on your device only. Ledger can lock with biometrics and blur when you leave it, and you can import or export a CSV whenever you want a copy.',
+      'Your spendings stay on your devices and sync through your own private iCloud, never through a spyglee server. Ledger can lock with biometrics and blur when you leave it, and you can import or export a CSV whenever you want a copy.',
     'ledger.store.apple': 'Download on the App Store',
     'ledger.store.google': 'Get it on Google Play',
   },
@@ -316,9 +316,9 @@ export const messages = {
     'peasy.f3': 'Śledzenie obecności',
     'peasy.f4': 'Synchronizacja członków na bieżąco',
     'ledger.label': 'Aplikacja do finansów osobistych',
-    'ledger.title': 'Wydatki, przychody, budżety i paragony zostają prywatnie tylko na Twoim urządzeniu.',
+    'ledger.title': 'Wydatki, przychody, budżety i paragony zostają prywatnie na Twoich urządzeniach i w Twoim własnym iCloud.',
     'ledger.text':
-      'Ledger pomaga zapisywać przychody i wydatki na różnych kontach, ustawiać miesięczne budżety, planować płatności cykliczne i grupować wydatki w kolekcje. Skanowanie paragonu odczytuje kupione rzeczy na Twoim urządzeniu, więc ceny rzeczy, które kupujesz, można porównywać w czasie.',
+      'Ledger pomaga zapisywać przychody i wydatki na różnych kontach, ustawiać miesięczne budżety, planować płatności cykliczne i grupować wydatki w kolekcje. Skanowanie paragonu odczytuje kupione rzeczy na Twoim urządzeniu, więc ceny rzeczy, które kupujesz, można porównywać w czasie. Wszystko synchronizuje się między iPhone’em a iPadem przez Twój prywatny iCloud.',
     'ledger.f1': 'Wydatki, przychody i budżety',
     'ledger.f2': 'Skanowanie paragonów na urządzeniu',
     'ledger.f3': 'Historia cen w czasie',
@@ -391,19 +391,19 @@ export const messages = {
     'cta.title':
       'Przynieś pomysł, proces albo system, który ma rosnąć bez kompromisów w bezpieczeństwie i prywatności.',
 
-    'ledger.metaTitle': 'Ledger — finanse osobiste, prywatnie tylko na Twoim urządzeniu | spyglee',
+    'ledger.metaTitle': 'Ledger — finanse osobiste, prywatnie na Twoich urządzeniach | spyglee',
     'ledger.metaDescription':
-      'Ledger to aplikacja do finansów osobistych: przychody, wydatki, budżety, skanowanie paragonów na urządzeniu i ceny rzeczy, które kupujesz.',
+      'Ledger to aplikacja do finansów osobistych: przychody, wydatki, budżety, skanowanie paragonów na urządzeniu i ceny rzeczy, które kupujesz, synchronizowane prywatnie przez Twój iCloud.',
     'ledger.eyebrow': 'Finanse osobiste',
     'ledger.lead':
-      'Ledger zapisuje przychody i wydatki, planuje to, co się powtarza, i pokazuje, ile naprawdę kosztują rzeczy, które kupujesz. Paragon jest odczytywany w telefonie, a transakcje tam zostają.',
+      'Ledger zapisuje przychody i wydatki, planuje to, co się powtarza, i pokazuje, ile naprawdę kosztują rzeczy, które kupujesz. Paragon jest odczytywany w telefonie, a transakcje zostają przy Tobie, synchronizowane tylko przez Twój własny iCloud.',
     'ledger.screensEyebrow': 'Ekrany',
     'ledger.screensTitle': 'Dlaczego Ledger.',
     'ledger.why.eyebrow': 'Różnica',
     'ledger.why.title': 'Z czego rezygnują inne aplikacje do budżetu.',
     'ledger.why.privacy.title': 'Całkowita prywatność',
     'ledger.why.privacy.text':
-      'Transakcje zostają na urządzeniu. Nie ma kopii na serwerze. Ledger może blokować się biometrią i rozmywać obraz, gdy z niego wychodzisz, a CSV wyeksportujesz, kiedy chcesz mieć własną kopię.',
+      'Transakcje zostają na Twoich urządzeniach i w Twoim prywatnym iCloud, który je synchronizuje. Nie ma kopii na serwerze spyglee i nie widzimy ich. Ledger może blokować się biometrią i rozmywać obraz, gdy z niego wychodzisz, a CSV wyeksportujesz, kiedy chcesz mieć własną kopię.',
     'ledger.why.design.title': 'Przejrzyście i wciąż kompletnie',
     'ledger.why.design.text':
       'Miesiąc to jeden wykres, a saldo jest pośrodku. Konta, budżety, planowane płatności i ceny z paragonów są pod ręką, bez zatłoczonego ekranu.',
@@ -438,7 +438,7 @@ export const messages = {
       'Zapisuj wydatki, przychody i przelewy między swoimi kontami. Kategorie porządkują wpisy, wyszukiwanie odnajduje je później, a kolekcje grupują wyjazd albo dowolny zestaw transakcji.',
     'ledger.feature.receipts.title': 'Kupione rzeczy odczytane na Twoim urządzeniu',
     'ledger.feature.receipts.text':
-      'Zrób zdjęcie paragonu albo udostępnij zdjęcie do Ledgera. Rozpoznawanie na urządzeniu odczytuje sprzedawcę, datę, sumę i każdą kupioną rzecz. Ten odczyt zostaje w telefonie.',
+      'Zrób zdjęcie paragonu albo udostępnij zdjęcie do Ledgera. Rozpoznawanie na urządzeniu odczytuje sprzedawcę, datę, sumę i każdą kupioną rzecz. Nic nie jest wysyłane do odczytu.',
     'ledger.feature.budgets.title': 'Budżety i planowane płatności',
     'ledger.feature.budgets.text':
       'Ustaw ogólny limit miesięczny i limit dla każdej kategorii. Ledger powiadamia, gdy wydatki dochodzą do linii. Planowane płatności powtarzają się same, gdy nadchodzi termin.',
@@ -447,7 +447,7 @@ export const messages = {
       'Kupione rzeczy z paragonów stają się historią cen. Inflacja osobista to średnia zmiana cen rzeczy, które kupujesz często, od pierwszych zakupów do ostatnich.',
     'ledger.feature.privacy.title': 'Prywatne domyślnie',
     'ledger.feature.privacy.text':
-      'Twoje wydatki zostają wyłącznie na Twoim urządzeniu. Ledger może blokować się biometrią i rozmywać obraz, gdy z niego wychodzisz, a CSV możesz zaimportować lub wyeksportować, kiedy chcesz mieć kopię.',
+      'Twoje wydatki zostają na Twoich urządzeniach i synchronizują się przez Twój prywatny iCloud, nigdy przez serwer spyglee. Ledger może blokować się biometrią i rozmywać obraz, gdy z niego wychodzisz, a CSV możesz zaimportować lub wyeksportować, kiedy chcesz mieć kopię.',
     'ledger.store.apple': 'Pobierz w App Store',
     'ledger.store.google': 'Pobierz w Google Play',
   },
@@ -542,9 +542,9 @@ export const messages = {
     'peasy.f3': 'Praćenje prisutnosti',
     'peasy.f4': 'Usklađivanje članova u stvarnom vremenu',
     'ledger.label': 'Aplikacija za osobne financije',
-    'ledger.title': 'Rashodi, prihodi, proračuni i računi ostaju privatno samo na vašem uređaju.',
+    'ledger.title': 'Rashodi, prihodi, proračuni i računi ostaju privatno na vašim uređajima i u vašem vlastitom iCloudu.',
     'ledger.text':
-      'Ledger pomaže bilježiti prihode i rashode na različitim računima, postavljati mjesečne proračune, planirati ponavljajuća plaćanja i grupirati potrošnju u zbirke. Skeniranje računa čita kupljene stvari na vašem uređaju, pa se cijene stvari koje kupujete mogu uspoređivati kroz vrijeme.',
+      'Ledger pomaže bilježiti prihode i rashode na različitim računima, postavljati mjesečne proračune, planirati ponavljajuća plaćanja i grupirati potrošnju u zbirke. Skeniranje računa čita kupljene stvari na vašem uređaju, pa se cijene stvari koje kupujete mogu uspoređivati kroz vrijeme. Sve se usklađuje između iPhonea i iPada putem vašeg privatnog iClouda.',
     'ledger.f1': 'Rashodi, prihodi i proračuni',
     'ledger.f2': 'Skeniranje računa na uređaju',
     'ledger.f3': 'Povijest cijena kroz vrijeme',
@@ -619,19 +619,19 @@ export const messages = {
     'cta.title':
       'Donesite ideju, tijek rada ili sustav koji treba rasti bez kompromisa u sigurnosti i privatnosti.',
 
-    'ledger.metaTitle': 'Ledger — osobne financije, privatno samo na vašem uređaju | spyglee',
+    'ledger.metaTitle': 'Ledger — osobne financije, privatno na vašim uređajima | spyglee',
     'ledger.metaDescription':
-      'Ledger je aplikacija za osobne financije: prihodi, rashodi, proračuni, čitanje računa na uređaju i cijene stvari koje kupujete.',
+      'Ledger je aplikacija za osobne financije: prihodi, rashodi, proračuni, čitanje računa na uređaju i cijene stvari koje kupujete, privatno usklađeno putem vašeg iClouda.',
     'ledger.eyebrow': 'Osobne financije',
     'ledger.lead':
-      'Ledger bilježi prihode i rashode, planira ono što se ponavlja i pokazuje koliko stvari koje kupujete stvarno koštaju. Račun se čita na telefonu, a transakcije ostaju ondje.',
+      'Ledger bilježi prihode i rashode, planira ono što se ponavlja i pokazuje koliko stvari koje kupujete stvarno koštaju. Račun se čita na telefonu, a transakcije ostaju kod vas, usklađene samo putem vašeg vlastitog iClouda.',
     'ledger.screensEyebrow': 'Zasloni',
     'ledger.screensTitle': 'Zašto Ledger.',
     'ledger.why.eyebrow': 'Razlika',
     'ledger.why.title': 'Čega se odriču druge aplikacije za proračun.',
     'ledger.why.privacy.title': 'Potpuna privatnost',
     'ledger.why.privacy.text':
-      'Transakcije ostaju na uređaju. Nema kopije na poslužitelju. Ledger se može zaključati biometrijom i zamutiti kad ga napustite, a CSV možete izvesti kad god želite vlastitu kopiju.',
+      'Transakcije ostaju na vašim uređajima i u vašem privatnom iCloudu, koji ih usklađuje. Nema kopije na poslužitelju tvrtke spyglee i ne možemo ih vidjeti. Ledger se može zaključati biometrijom i zamutiti kad ga napustite, a CSV možete izvesti kad god želite vlastitu kopiju.',
     'ledger.why.design.title': 'Čisto, a ipak potpuno',
     'ledger.why.design.text':
       'Mjesec je jedan grafikon, sa saldom u sredini. Računi, proračuni, planirana plaćanja i cijene s računa su tu, bez prenatrpanog zaslona.',
@@ -666,7 +666,7 @@ export const messages = {
       'Bilježite rashode, prihode i prijenose između svojih računa. Kategorije drže svaki unos na mjestu, pretraga ga kasnije nalazi, a zbirke grupiraju putovanje ili bilo koji skup transakcija.',
     'ledger.feature.receipts.title': 'Kupljene stvari pročitane na vašem uređaju',
     'ledger.feature.receipts.text':
-      'Fotografirajte račun ili podijelite fotografiju u Ledger. Prepoznavanje na uređaju čita trgovca, datum, ukupni iznos i svaku kupljenu stvar. To čitanje ostaje na telefonu.',
+      'Fotografirajte račun ili podijelite fotografiju u Ledger. Prepoznavanje na uređaju čita trgovca, datum, ukupni iznos i svaku kupljenu stvar. Ništa se ne šalje na čitanje.',
     'ledger.feature.budgets.title': 'Proračuni i planirana plaćanja',
     'ledger.feature.budgets.text':
       'Postavite opći mjesečni limit i limit za svaku kategoriju. Ledger vas obavještava kad rashodi dođu do crte. Planirana plaćanja ponavljaju se sama kad dođu na naplatu.',
@@ -675,7 +675,7 @@ export const messages = {
       'Kupljene stvari s računa postaju povijest cijena. Osobna inflacija je prosječna promjena cijena stvari koje često kupujete, od prvih kupnji do najnovijih.',
     'ledger.feature.privacy.title': 'Privatno prema zadanim postavkama',
     'ledger.feature.privacy.text':
-      'Vaši rashodi ostaju samo na vašem uređaju. Ledger se može zaključati biometrijom i zamutiti kad ga napustite, a CSV možete uvesti ili izvesti kad god želite kopiju.',
+      'Vaši rashodi ostaju na vašim uređajima i usklađuju se putem vašeg privatnog iClouda, nikad preko poslužitelja tvrtke spyglee. Ledger se može zaključati biometrijom i zamutiti kad ga napustite, a CSV možete uvesti ili izvesti kad god želite kopiju.',
     'ledger.store.apple': 'Preuzmi na App Storeu',
     'ledger.store.google': 'Preuzmi na Google Playu',
   },
@@ -768,9 +768,9 @@ export const messages = {
     'peasy.f3': 'Відстеження відвідуваності',
     'peasy.f4': 'Синхронізація учасників у реальному часі',
     'ledger.label': 'Застосунок для особистих фінансів',
-    'ledger.title': 'Витрати, доходи, бюджети та чеки залишаються приватно лише на вашому пристрої.',
+    'ledger.title': 'Витрати, доходи, бюджети та чеки залишаються приватно на ваших пристроях і у вашому власному iCloud.',
     'ledger.text':
-      'Ledger допомагає записувати доходи та витрати на різних рахунках, задавати місячні бюджети, планувати регулярні платежі й групувати витрати в колекції. Сканування чека зчитує куплені речі на вашому пристрої, тож ціни речей, які ви купуєте, можна порівнювати з часом.',
+      'Ledger допомагає записувати доходи та витрати на різних рахунках, задавати місячні бюджети, планувати регулярні платежі й групувати витрати в колекції. Сканування чека зчитує куплені речі на вашому пристрої, тож ціни речей, які ви купуєте, можна порівнювати з часом. Усе синхронізується між iPhone та iPad через ваш приватний iCloud.',
     'ledger.f1': 'Витрати, доходи та бюджети',
     'ledger.f2': 'Сканування чеків на пристрої',
     'ledger.f3': 'Історія цін із часом',
@@ -844,19 +844,19 @@ export const messages = {
     'cta.title':
       'Принесіть ідею, процес або систему, якій треба зростати без компромісів у безпеці та приватності.',
 
-    'ledger.metaTitle': 'Ledger — особисті фінанси, приватно лише на вашому пристрої | spyglee',
+    'ledger.metaTitle': 'Ledger — особисті фінанси, приватно на ваших пристроях | spyglee',
     'ledger.metaDescription':
-      'Ledger — застосунок для особистих фінансів: доходи, витрати, бюджети, зчитування чеків на пристрої та ціни речей, які ви купуєте.',
+      'Ledger — застосунок для особистих фінансів: доходи, витрати, бюджети, зчитування чеків на пристрої та ціни речей, які ви купуєте, з приватною синхронізацією через ваш iCloud.',
     'ledger.eyebrow': 'Особисті фінанси',
     'ledger.lead':
-      'Ledger записує доходи та витрати, планує те, що повторюється, і показує, скільки насправді коштують речі, які ви купуєте. Чек зчитується на телефоні, і транзакції залишаються там.',
+      'Ledger записує доходи та витрати, планує те, що повторюється, і показує, скільки насправді коштують речі, які ви купуєте. Чек зчитується на телефоні, а транзакції залишаються з вами й синхронізуються лише через ваш власний iCloud.',
     'ledger.screensEyebrow': 'Екрани',
     'ledger.screensTitle': 'Чому Ledger.',
     'ledger.why.eyebrow': 'Відмінність',
     'ledger.why.title': 'Від чого відмовляються інші застосунки для бюджету.',
     'ledger.why.privacy.title': 'Повна приватність',
     'ledger.why.privacy.text':
-      'Транзакції залишаються на пристрої. Копії на сервері немає. Ledger може блокуватися біометрією й розмивати екран, коли ви його залишаєте, а CSV можна експортувати, коли потрібна власна копія.',
+      'Транзакції залишаються на ваших пристроях і у вашому приватному iCloud, який їх синхронізує. Копії на сервері spyglee немає, і ми їх не бачимо. Ledger може блокуватися біометрією й розмивати екран, коли ви його залишаєте, а CSV можна експортувати, коли потрібна власна копія.',
     'ledger.why.design.title': 'Спокійно і водночас повно',
     'ledger.why.design.text':
       'Місяць — це одна діаграма, а сальдо в центрі. Рахунки, бюджети, заплановані платежі та ціни з чеків поруч, без перевантаженого екрана.',
@@ -891,7 +891,7 @@ export const messages = {
       'Записуйте витрати, доходи та перекази між своїми рахунками. Категорії тримають кожен запис на місці, пошук знаходить його згодом, а колекції групують поїздку або будь-який набір транзакцій.',
     'ledger.feature.receipts.title': 'Куплені речі, зчитані на вашому пристрої',
     'ledger.feature.receipts.text':
-      'Сфотографуйте чек або поділіться знімком із Ledger. Розпізнавання на пристрої зчитує продавця, дату, суму та кожну куплену річ. Це зчитування залишається в телефоні.',
+      'Сфотографуйте чек або поділіться знімком із Ledger. Розпізнавання на пристрої зчитує продавця, дату, суму та кожну куплену річ. Нічого не надсилається на розпізнавання.',
     'ledger.feature.budgets.title': 'Бюджети та заплановані платежі',
     'ledger.feature.budgets.text':
       'Задайте загальний місячний ліміт і ліміт для кожної категорії. Ledger сповіщає, коли витрати доходять до межі. Заплановані платежі повторюються самі, коли настає строк.',
@@ -900,7 +900,7 @@ export const messages = {
       'Куплені речі з чеків стають історією цін. Особиста інфляція — це середня зміна цін на речі, які ви купуєте часто, від перших покупок до останніх.',
     'ledger.feature.privacy.title': 'Приватне за замовчуванням',
     'ledger.feature.privacy.text':
-      'Ваші витрати залишаються лише на вашому пристрої. Ledger може блокуватися біометрією й розмивати екран, коли ви його залишаєте, а CSV можна імпортувати чи експортувати, коли потрібна копія.',
+      'Ваші витрати залишаються на ваших пристроях і синхронізуються через ваш приватний iCloud, ніколи через сервер spyglee. Ledger може блокуватися біометрією й розмивати екран, коли ви його залишаєте, а CSV можна імпортувати чи експортувати, коли потрібна копія.',
     'ledger.store.apple': 'Завантажити в App Store',
     'ledger.store.google': 'Завантажити в Google Play',
   },

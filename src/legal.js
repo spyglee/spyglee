@@ -4,12 +4,12 @@ export const legal = {
   en: {
     back: 'Ledger',
     updatedLabel: 'Last updated',
-    updated: '2 November 2026',
+    updated: '2 December 2026',
     privacy: {
       title: 'Privacy Policy',
-      description: 'How Ledger handles your information: your financial data stays on your device, with no account and no server.',
+      description: 'How Ledger handles your information: your financial data stays on your devices and in your own iCloud, with no Ledger account and no spyglee server.',
       intro:
-        'This policy explains how Ledger, the personal finance app made by spyglee, handles your information. In short: Ledger keeps your financial data on your device. There is no account, no server holding your records, and we cannot see what you enter.',
+        'This policy explains how Ledger, the personal finance app made by spyglee, handles your information. In short: Ledger keeps your financial data on your device and, if you use iCloud, in your own private iCloud storage. There is no Ledger account, no spyglee server holding your records, and we cannot see what you enter.',
       sections: [
         {
           title: 'Who we are',
@@ -18,9 +18,9 @@ export const legal = {
           ],
         },
         {
-          title: 'Data that stays on your device',
+          title: 'Where your data is stored',
           body: [
-            'Everything you enter or create in Ledger is stored locally on your device, including:',
+            'Everything you enter or create in Ledger is stored on your device, including:',
             [
               'accounts, transactions, transfers, categories, and collections;',
               'budgets and planned or recurring payments;',
@@ -28,7 +28,16 @@ export const legal = {
               'price history and personal inflation figures;',
               'app settings.',
             ],
-            'This data is not sent to spyglee or to anyone else, and we have no copy of it.',
+            'This data is not sent to spyglee, and we have no copy of it. If you use iCloud sync, it is also stored in your own iCloud account, as described below.',
+          ],
+        },
+        {
+          title: 'iCloud sync',
+          body: [
+            'On iPhone and iPad, if you are signed in to iCloud and iCloud is turned on for Ledger, Ledger keeps a copy of the data listed above, including receipt photos, in the private database of your own iCloud account, and uses it to sync your data between your devices signed in to the same Apple Account.',
+            'This private database belongs to your iCloud account. spyglee cannot access it, and it is not shared with other people. Apple stores and protects it under the iCloud Terms and Conditions and Apple’s Privacy Policy, and it counts towards your iCloud storage.',
+            'Ledger also uses iCloud to remember a few small settings across your devices, such as whether its default categories have already been created.',
+            'To stop syncing, turn off iCloud for Ledger in your device settings; the data already on the device stays there. To remove the copy in iCloud, delete Ledger’s data in your iCloud storage settings. Sync through iCloud is available only on Apple devices.',
           ],
         },
         {
@@ -66,7 +75,7 @@ export const legal = {
           title: 'What we do not do',
           body: [
             [
-              'We do not require an account or sign-in.',
+              'We do not require a Ledger account or sign-in. iCloud sync uses the Apple Account already on your device.',
               'We do not show ads or use advertising trackers.',
               'We do not sell, rent, or share your data.',
               'We do not build profiles about you.',
@@ -88,7 +97,7 @@ export const legal = {
         {
           title: 'Your rights',
           body: [
-            'Because your Ledger data stays on your device, you control it directly: you can view, change, export, or delete it in the app at any time. Deleting the app removes its data from the device, apart from any backups or exported copies you keep.',
+            'Because your Ledger data stays on your devices and in your own iCloud, you control it directly: you can view, change, export, or delete it in the app at any time, and changes and deletions sync to your other devices. Deleting the app removes its data from that device; the copy in iCloud stays until you delete it in your iCloud storage settings, and any backups or exported copies you keep are not affected.',
             'If you are in the European Economic Area, the United Kingdom, or another place with similar laws, you have the right to access, correct, delete, restrict, or object to the processing of personal data we hold about you, and to lodge a complaint with your data protection authority. In practice, the only personal data we may hold is email correspondence with you.',
           ],
         },
@@ -135,7 +144,7 @@ export const legal = {
         {
           title: 'Your data and backups',
           body: [
-            'Your data is stored only on your device, and spyglee has no copy of it. If you lose or reset your device or delete the app, your data may be lost unless you have a device backup or an exported CSV file. You are responsible for keeping your own copies. How information is handled is described in the Privacy Policy.',
+            'Your data is stored on your device and, if you use iCloud sync, in your own iCloud account. spyglee has no copy of it. iCloud sync is provided by Apple and may be delayed, interrupted, or unavailable, and it is not a backup: something you delete on one device is deleted on the others too. If you lose or reset your device or delete the app, your data may be lost unless it is in iCloud, a device backup, or an exported CSV file. You are responsible for keeping your own copies. How information is handled is described in the Privacy Policy.',
           ],
         },
         {
@@ -214,12 +223,12 @@ export const legal = {
   pl: {
     back: 'Ledger',
     updatedLabel: 'Ostatnia aktualizacja',
-    updated: '2 listopada 2026',
+    updated: '2 grudnia 2026',
     privacy: {
       title: 'Polityka prywatności',
-      description: 'Jak Ledger traktuje Twoje informacje: dane finansowe zostają na Twoim urządzeniu, bez konta i bez serwera.',
+      description: 'Jak Ledger traktuje Twoje informacje: dane finansowe zostają na Twoich urządzeniach i w Twoim własnym iCloud, bez konta Ledger i bez serwera spyglee.',
       intro:
-        'Ta polityka wyjaśnia, jak Ledger, aplikacja do finansów osobistych stworzona przez spyglee, traktuje Twoje informacje. W skrócie: Ledger przechowuje Twoje dane finansowe na Twoim urządzeniu. Nie ma konta ani serwera z Twoimi zapisami i nie widzimy tego, co wprowadzasz.',
+        'Ta polityka wyjaśnia, jak Ledger, aplikacja do finansów osobistych stworzona przez spyglee, traktuje Twoje informacje. W skrócie: Ledger przechowuje Twoje dane finansowe na Twoim urządzeniu, a jeśli korzystasz z iCloud — także w Twoim prywatnym miejscu w iCloud. Nie ma konta Ledger ani serwera spyglee z Twoimi zapisami i nie widzimy tego, co wprowadzasz.',
       sections: [
         {
           title: 'Kim jesteśmy',
@@ -228,9 +237,9 @@ export const legal = {
           ],
         },
         {
-          title: 'Dane, które zostają na urządzeniu',
+          title: 'Gdzie przechowywane są dane',
           body: [
-            'Wszystko, co wprowadzasz lub tworzysz w Ledgerze, jest przechowywane lokalnie na Twoim urządzeniu, w tym:',
+            'Wszystko, co wprowadzasz lub tworzysz w Ledgerze, jest przechowywane na Twoim urządzeniu, w tym:',
             [
               'konta, transakcje, przelewy, kategorie i kolekcje;',
               'budżety oraz planowane i cykliczne płatności;',
@@ -238,7 +247,16 @@ export const legal = {
               'historia cen i wskaźniki inflacji osobistej;',
               'ustawienia aplikacji.',
             ],
-            'Te dane nie są wysyłane do spyglee ani do nikogo innego i nie mamy ich kopii.',
+            'Te dane nie są wysyłane do spyglee i nie mamy ich kopii. Jeśli korzystasz z synchronizacji iCloud, są też przechowywane na Twoim własnym koncie iCloud, jak opisano niżej.',
+          ],
+        },
+        {
+          title: 'Synchronizacja iCloud',
+          body: [
+            'Na iPhonie i iPadzie, jeśli jesteś zalogowany do iCloud i iCloud jest włączony dla Ledgera, Ledger przechowuje kopię wymienionych wyżej danych, w tym zdjęć paragonów, w prywatnej bazie danych Twojego konta iCloud i dzięki niej synchronizuje dane między Twoimi urządzeniami zalogowanymi na to samo Konto Apple.',
+            'Ta prywatna baza danych należy do Twojego konta iCloud. spyglee nie ma do niej dostępu i nie jest ona udostępniana innym osobom. Apple przechowuje ją i chroni zgodnie z Warunkami iCloud i Polityką prywatności Apple, a zajmuje ona miejsce w Twojej przestrzeni iCloud.',
+            'Ledger używa też iCloud, aby zapamiętać na Twoich urządzeniach kilka drobnych ustawień, na przykład to, czy domyślne kategorie zostały już utworzone.',
+            'Aby wyłączyć synchronizację, wyłącz iCloud dla Ledgera w ustawieniach urządzenia; dane, które są już na urządzeniu, na nim zostaną. Aby usunąć kopię z iCloud, usuń dane Ledgera w ustawieniach przestrzeni iCloud. Synchronizacja przez iCloud jest dostępna tylko na urządzeniach Apple.',
           ],
         },
         {
@@ -276,7 +294,7 @@ export const legal = {
           title: 'Czego nie robimy',
           body: [
             [
-              'Nie wymagamy konta ani logowania.',
+              'Nie wymagamy konta Ledger ani logowania. Synchronizacja iCloud korzysta z Konta Apple, które masz już na urządzeniu.',
               'Nie wyświetlamy reklam i nie używamy trackerów reklamowych.',
               'Nie sprzedajemy, nie wynajmujemy i nie udostępniamy Twoich danych.',
               'Nie tworzymy Twojego profilu.',
@@ -298,7 +316,7 @@ export const legal = {
         {
           title: 'Twoje prawa',
           body: [
-            'Ponieważ dane Ledgera zostają na Twoim urządzeniu, kontrolujesz je bezpośrednio: w każdej chwili możesz je przeglądać, zmieniać, eksportować lub usuwać w aplikacji. Usunięcie aplikacji usuwa jej dane z urządzenia, z wyjątkiem zachowanych kopii zapasowych lub wyeksportowanych plików.',
+            'Ponieważ dane Ledgera zostają na Twoich urządzeniach i w Twoim własnym iCloud, kontrolujesz je bezpośrednio: w każdej chwili możesz je przeglądać, zmieniać, eksportować lub usuwać w aplikacji, a zmiany i usunięcia synchronizują się z innymi urządzeniami. Usunięcie aplikacji usuwa jej dane z tego urządzenia; kopia w iCloud zostaje, dopóki nie usuniesz jej w ustawieniach przestrzeni iCloud, a zachowane kopie zapasowe i wyeksportowane pliki pozostają nienaruszone.',
             'Jeśli przebywasz w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii lub innym miejscu z podobnymi przepisami, masz prawo dostępu do danych osobowych, które o Tobie przechowujemy, ich sprostowania, usunięcia, ograniczenia przetwarzania lub wniesienia sprzeciwu, a także prawo złożenia skargi do organu ochrony danych (w Polsce — Prezesa UODO). W praktyce jedynymi danymi osobowymi, które możemy posiadać, jest korespondencja e-mail z Tobą.',
           ],
         },
@@ -345,7 +363,7 @@ export const legal = {
         {
           title: 'Twoje dane i kopie zapasowe',
           body: [
-            'Twoje dane są przechowywane wyłącznie na Twoim urządzeniu, a spyglee nie ma ich kopii. Jeśli zgubisz lub zresetujesz urządzenie albo usuniesz aplikację, dane mogą zostać utracone, chyba że masz kopię zapasową urządzenia lub wyeksportowany plik CSV. Odpowiadasz za przechowywanie własnych kopii. Sposób traktowania informacji opisuje Polityka prywatności.',
+            'Twoje dane są przechowywane na Twoim urządzeniu, a jeśli korzystasz z synchronizacji iCloud — także na Twoim własnym koncie iCloud. spyglee nie ma ich kopii. Synchronizację iCloud zapewnia Apple; może być opóźniona, przerwana lub niedostępna i nie jest kopią zapasową: to, co usuniesz na jednym urządzeniu, zostaje usunięte także na pozostałych. Jeśli zgubisz lub zresetujesz urządzenie albo usuniesz aplikację, dane mogą zostać utracone, chyba że są w iCloud, w kopii zapasowej urządzenia lub w wyeksportowanym pliku CSV. Odpowiadasz za przechowywanie własnych kopii. Sposób traktowania informacji opisuje Polityka prywatności.',
           ],
         },
         {
@@ -424,12 +442,12 @@ export const legal = {
   hr: {
     back: 'Ledger',
     updatedLabel: 'Zadnje ažuriranje',
-    updated: '2. studenoga 2026.',
+    updated: '2. prosinca 2026.',
     privacy: {
       title: 'Pravila privatnosti',
-      description: 'Kako Ledger postupa s vašim podacima: financijski podaci ostaju na vašem uređaju, bez računa i bez poslužitelja.',
+      description: 'Kako Ledger postupa s vašim podacima: financijski podaci ostaju na vašim uređajima i u vašem vlastitom iCloudu, bez Ledger računa i bez poslužitelja tvrtke spyglee.',
       intro:
-        'Ova pravila objašnjavaju kako Ledger, aplikacija za osobne financije tvrtke spyglee, postupa s vašim podacima. Ukratko: Ledger čuva vaše financijske podatke na vašem uređaju. Nema korisničkog računa ni poslužitelja s vašim zapisima, a mi ne vidimo što unosite.',
+        'Ova pravila objašnjavaju kako Ledger, aplikacija za osobne financije tvrtke spyglee, postupa s vašim podacima. Ukratko: Ledger čuva vaše financijske podatke na vašem uređaju i, ako koristite iCloud, u vašem privatnom prostoru na iCloudu. Nema Ledger korisničkog računa ni poslužitelja tvrtke spyglee s vašim zapisima, a mi ne vidimo što unosite.',
       sections: [
         {
           title: 'Tko smo',
@@ -438,9 +456,9 @@ export const legal = {
           ],
         },
         {
-          title: 'Podaci koji ostaju na uređaju',
+          title: 'Gdje se podaci pohranjuju',
           body: [
-            'Sve što unesete ili izradite u Ledgeru pohranjuje se lokalno na vašem uređaju, uključujući:',
+            'Sve što unesete ili izradite u Ledgeru pohranjuje se na vašem uređaju, uključujući:',
             [
               'račune, transakcije, prijenose, kategorije i kolekcije;',
               'budžete te planirana i ponavljajuća plaćanja;',
@@ -448,7 +466,16 @@ export const legal = {
               'povijest cijena i pokazatelje osobne inflacije;',
               'postavke aplikacije.',
             ],
-            'Ti se podaci ne šalju tvrtki spyglee niti bilo kome drugome i nemamo njihovu kopiju.',
+            'Ti se podaci ne šalju tvrtki spyglee i nemamo njihovu kopiju. Ako koristite iCloud usklađivanje, pohranjuju se i na vašem vlastitom iCloud računu, kako je opisano u nastavku.',
+          ],
+        },
+        {
+          title: 'iCloud usklađivanje',
+          body: [
+            'Na iPhoneu i iPadu, ako ste prijavljeni na iCloud i iCloud je uključen za Ledger, Ledger čuva kopiju gore navedenih podataka, uključujući fotografije računa, u privatnoj bazi podataka vašeg iCloud računa i pomoću nje usklađuje podatke među vašim uređajima prijavljenima na isti Apple račun.',
+            'Ta privatna baza podataka pripada vašem iCloud računu. spyglee joj nema pristup i ne dijeli se s drugim osobama. Apple je pohranjuje i štiti u skladu s Uvjetima iCloud usluge i Appleovim pravilima privatnosti, a zauzima prostor u vašoj iCloud pohrani.',
+            'Ledger koristi iCloud i za pamćenje nekoliko malih postavki na svim vašim uređajima, primjerice jesu li zadane kategorije već stvorene.',
+            'Za prekid usklađivanja isključite iCloud za Ledger u postavkama uređaja; podaci koji su već na uređaju ostaju na njemu. Za uklanjanje kopije s iClouda izbrišite podatke Ledgera u postavkama iCloud pohrane. Usklađivanje putem iClouda dostupno je samo na Apple uređajima.',
           ],
         },
         {
@@ -486,7 +513,7 @@ export const legal = {
           title: 'Što ne radimo',
           body: [
             [
-              'Ne tražimo korisnički račun ni prijavu.',
+              'Ne tražimo Ledger korisnički račun ni prijavu. iCloud usklađivanje koristi Apple račun koji već imate na uređaju.',
               'Ne prikazujemo oglase i ne koristimo oglasne alate za praćenje.',
               'Ne prodajemo, ne iznajmljujemo i ne dijelimo vaše podatke.',
               'Ne izrađujemo vaš profil.',
@@ -508,7 +535,7 @@ export const legal = {
         {
           title: 'Vaša prava',
           body: [
-            'Budući da podaci Ledgera ostaju na vašem uređaju, njima upravljate izravno: u aplikaciji ih u svakom trenutku možete pregledati, mijenjati, izvesti ili izbrisati. Brisanje aplikacije uklanja njezine podatke s uređaja, osim sigurnosnih kopija ili izvezenih datoteka koje zadržite.',
+            'Budući da podaci Ledgera ostaju na vašim uređajima i u vašem vlastitom iCloudu, njima upravljate izravno: u aplikaciji ih u svakom trenutku možete pregledati, mijenjati, izvesti ili izbrisati, a izmjene i brisanja usklađuju se s ostalim uređajima. Brisanje aplikacije uklanja njezine podatke s tog uređaja; kopija na iCloudu ostaje dok je ne izbrišete u postavkama iCloud pohrane, a sigurnosne kopije i izvezene datoteke koje zadržite ostaju netaknute.',
             'Ako se nalazite u Europskom gospodarskom prostoru, Ujedinjenom Kraljevstvu ili drugdje sa sličnim propisima, imate pravo na pristup osobnim podacima koje o vama čuvamo, njihov ispravak, brisanje, ograničenje obrade ili prigovor na obradu, kao i pravo podnijeti pritužbu nadzornom tijelu za zaštitu podataka (u Hrvatskoj — AZOP). U praksi su jedini osobni podaci koje možemo imati naša korespondencija e-poštom s vama.',
           ],
         },
@@ -555,7 +582,7 @@ export const legal = {
         {
           title: 'Vaši podaci i sigurnosne kopije',
           body: [
-            'Vaši podaci pohranjeni su samo na vašem uređaju i spyglee nema njihovu kopiju. Ako izgubite ili resetirate uređaj ili izbrišete aplikaciju, podaci se mogu izgubiti, osim ako imate sigurnosnu kopiju uređaja ili izvezenu CSV datoteku. Vi ste odgovorni za čuvanje vlastitih kopija. Postupanje s podacima opisano je u Pravilima privatnosti.',
+            'Vaši podaci pohranjeni su na vašem uređaju i, ako koristite iCloud usklađivanje, na vašem vlastitom iCloud računu. spyglee nema njihovu kopiju. iCloud usklađivanje pruža Apple; može kasniti, biti prekinuto ili nedostupno i nije sigurnosna kopija: ono što izbrišete na jednom uređaju briše se i na ostalima. Ako izgubite ili resetirate uređaj ili izbrišete aplikaciju, podaci se mogu izgubiti, osim ako su na iCloudu, u sigurnosnoj kopiji uređaja ili u izvezenoj CSV datoteci. Vi ste odgovorni za čuvanje vlastitih kopija. Postupanje s podacima opisano je u Pravilima privatnosti.',
           ],
         },
         {
@@ -634,12 +661,12 @@ export const legal = {
   uk: {
     back: 'Ledger',
     updatedLabel: 'Останнє оновлення',
-    updated: '2 листопада 2026 р.',
+    updated: '2 грудня 2026 р.',
     privacy: {
       title: 'Політика конфіденційності',
-      description: 'Як Ledger поводиться з вашою інформацією: фінансові дані залишаються на вашому пристрої, без облікового запису й без сервера.',
+      description: 'Як Ledger поводиться з вашою інформацією: фінансові дані залишаються на ваших пристроях і у вашому власному iCloud, без облікового запису Ledger і без сервера spyglee.',
       intro:
-        'Ця політика пояснює, як Ledger, застосунок для особистих фінансів від spyglee, поводиться з вашою інформацією. Коротко: Ledger зберігає ваші фінансові дані на вашому пристрої. Немає облікового запису чи сервера з вашими записами, і ми не бачимо того, що ви вводите.',
+        'Ця політика пояснює, як Ledger, застосунок для особистих фінансів від spyglee, поводиться з вашою інформацією. Коротко: Ledger зберігає ваші фінансові дані на вашому пристрої, а якщо ви користуєтеся iCloud, — ще й у вашому приватному сховищі iCloud. Немає облікового запису Ledger чи сервера spyglee з вашими записами, і ми не бачимо того, що ви вводите.',
       sections: [
         {
           title: 'Хто ми',
@@ -648,9 +675,9 @@ export const legal = {
           ],
         },
         {
-          title: 'Дані, що залишаються на пристрої',
+          title: 'Де зберігаються дані',
           body: [
-            'Усе, що ви вводите або створюєте в Ledger, зберігається локально на вашому пристрої, зокрема:',
+            'Усе, що ви вводите або створюєте в Ledger, зберігається на вашому пристрої, зокрема:',
             [
               'рахунки, транзакції, перекази, категорії та колекції;',
               'бюджети, заплановані й регулярні платежі;',
@@ -658,7 +685,16 @@ export const legal = {
               'історія цін і показники особистої інфляції;',
               'налаштування застосунку.',
             ],
-            'Ці дані не надсилаються spyglee чи будь-кому іншому, і ми не маємо їхньої копії.',
+            'Ці дані не надсилаються spyglee, і ми не маємо їхньої копії. Якщо ви користуєтеся синхронізацією iCloud, вони також зберігаються у вашому власному обліковому записі iCloud, як описано нижче.',
+          ],
+        },
+        {
+          title: 'Синхронізація iCloud',
+          body: [
+            'На iPhone та iPad, якщо ви ввійшли в iCloud і iCloud увімкнено для Ledger, Ledger зберігає копію наведених вище даних, зокрема фото чеків, у приватній базі даних вашого облікового запису iCloud і за її допомогою синхронізує дані між вашими пристроями, на яких виконано вхід у той самий Обліковий запис Apple.',
+            'Ця приватна база даних належить вашому обліковому запису iCloud. spyglee не має до неї доступу, і вона не надається іншим людям. Apple зберігає й захищає її відповідно до Умов iCloud і Політики конфіденційності Apple, і вона займає місце у вашому сховищі iCloud.',
+            'Ledger також використовує iCloud, щоб пам’ятати на всіх ваших пристроях кілька дрібних налаштувань, наприклад чи вже створено типові категорії.',
+            'Щоб припинити синхронізацію, вимкніть iCloud для Ledger у налаштуваннях пристрою; дані, які вже є на пристрої, залишаться на ньому. Щоб видалити копію з iCloud, видаліть дані Ledger у налаштуваннях сховища iCloud. Синхронізація через iCloud доступна лише на пристроях Apple.',
           ],
         },
         {
@@ -696,7 +732,7 @@ export const legal = {
           title: 'Чого ми не робимо',
           body: [
             [
-              'Ми не вимагаємо облікового запису чи входу.',
+              'Ми не вимагаємо облікового запису Ledger чи входу. Синхронізація iCloud використовує Обліковий запис Apple, який уже є на вашому пристрої.',
               'Ми не показуємо рекламу й не використовуємо рекламних трекерів.',
               'Ми не продаємо, не здаємо в оренду й не передаємо ваші дані.',
               'Ми не створюємо вашого профілю.',
@@ -718,7 +754,7 @@ export const legal = {
         {
           title: 'Ваші права',
           body: [
-            'Оскільки дані Ledger залишаються на вашому пристрої, ви контролюєте їх безпосередньо: будь-коли можете переглядати, змінювати, експортувати чи видаляти їх у застосунку. Видалення застосунку прибирає його дані з пристрою, окрім резервних копій або експортованих файлів, які ви зберігаєте.',
+            'Оскільки дані Ledger залишаються на ваших пристроях і у вашому власному iCloud, ви контролюєте їх безпосередньо: будь-коли можете переглядати, змінювати, експортувати чи видаляти їх у застосунку, а зміни й видалення синхронізуються з іншими пристроями. Видалення застосунку прибирає його дані з цього пристрою; копія в iCloud залишається, доки ви не видалите її в налаштуваннях сховища iCloud, а резервні копії та експортовані файли, які ви зберігаєте, лишаються недоторканими.',
             'Якщо ви перебуваєте в Європейській економічній зоні, Великій Британії чи іншому місці з подібним законодавством, ви маєте право на доступ до персональних даних, які ми про вас зберігаємо, їх виправлення, видалення, обмеження обробки чи заперечення проти неї, а також право подати скаргу до органу із захисту даних. В Україні такі звернення розглядає Уповноважений Верховної Ради України з прав людини. На практиці єдині персональні дані, які ми можемо мати, — це листування з вами електронною поштою.',
           ],
         },
@@ -765,7 +801,7 @@ export const legal = {
         {
           title: 'Ваші дані та резервні копії',
           body: [
-            'Ваші дані зберігаються лише на вашому пристрої, і spyglee не має їхньої копії. Якщо ви загубите чи скинете пристрій або видалите застосунок, дані можуть бути втрачені, якщо у вас немає резервної копії пристрою чи експортованого CSV-файлу. Ви відповідаєте за збереження власних копій. Поводження з інформацією описано в Політиці конфіденційності.',
+            'Ваші дані зберігаються на вашому пристрої, а якщо ви користуєтеся синхронізацією iCloud, — також у вашому власному обліковому записі iCloud. spyglee не має їхньої копії. Синхронізацію iCloud забезпечує Apple; вона може затримуватися, перериватися чи бути недоступною й не є резервною копією: те, що ви видалите на одному пристрої, видаляється й на інших. Якщо ви загубите чи скинете пристрій або видалите застосунок, дані можуть бути втрачені, якщо їх немає в iCloud, у резервній копії пристрою чи в експортованому CSV-файлі. Ви відповідаєте за збереження власних копій. Поводження з інформацією описано в Політиці конфіденційності.',
           ],
         },
         {
