@@ -44,7 +44,7 @@ p {
 h1 {
   max-width: 980px;
   margin-bottom: 22px;
-  font-size: clamp(3.7rem, 8vw, 7.4rem);
+  font-size: clamp(3.35rem, 5vw, 5rem);
   font-weight: 700;
   line-height: 0.92;
   letter-spacing: 0;
@@ -53,7 +53,7 @@ h1 {
 h2 {
   max-width: 840px;
   margin-bottom: 0;
-  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-size: clamp(2.55rem, 3.4vw, 3.4rem);
   font-weight: 700;
   line-height: 0.98;
   letter-spacing: 0;
