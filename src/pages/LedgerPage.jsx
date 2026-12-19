@@ -8,7 +8,7 @@ import './LedgerPage.css';
 
 // Install URLs for bundle id work.spyglee.ledger. The App Store listing is not
 // public yet, so this uses the bundle id until App Store Connect assigns a numeric id.
-const APP_STORE_URL = 'https://apps.apple.com/app/bundleid/work.spyglee.ledger';
+const APP_STORE_URL = 'https://apps.apple.com/hr/app/ledger-money-budget/id6841939056';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=work.spyglee.ledger';
 
 const screens = [
@@ -57,9 +57,10 @@ export function LedgerPage() {
           <a className="store-link" href={APP_STORE_URL} target="_blank" rel="noreferrer">
             <img src="/app-store.svg" alt={t('ledger.store.apple')} />
           </a>
-          <a className="store-link store-link-play" href={PLAY_STORE_URL} target="_blank" rel="noreferrer">
+          <a disabled className="store-link store-link-play" href={PLAY_STORE_URL} target="_blank" rel="noreferrer">
             <img src="/google-play.png" alt={t('ledger.store.google')} />
           </a>
+          <a>Coming soon</a>
         </div>
       </header>
 
