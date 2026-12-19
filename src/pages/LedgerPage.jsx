@@ -57,10 +57,10 @@ export function LedgerPage() {
           <a className="store-link" href={APP_STORE_URL} target="_blank" rel="noreferrer">
             <img src="/app-store.svg" alt={t('ledger.store.apple')} />
           </a>
-          <a disabled className="store-link store-link-play" href={PLAY_STORE_URL} target="_blank" rel="noreferrer">
+          {/* <a disabled className="store-link store-link-play" href={PLAY_STORE_URL} target="_blank" rel="noreferrer">
             <img src="/google-play.png" alt={t('ledger.store.google')} />
           </a>
-          <a>Coming soon</a>
+          <a>Coming soon</a> */}
         </div>
       </header>
 
