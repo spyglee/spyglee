@@ -21,6 +21,18 @@
   font-weight: 500;
 }
 
+.nav-lang {
+  display: none;
+}
+
+.nav-lang .lang-menu {
+  top: calc(100% + 8px);
+  right: 0;
+  bottom: auto;
+  left: auto;
+  transform: none;
+}
+
 .nav-links a:hover {
   color: #000000;
 }
@@ -32,6 +44,10 @@
 
   .nav-links {
     display: none;
+  }
+
+  .nav-lang {
+    display: block;
   }
 }
 

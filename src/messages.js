@@ -167,14 +167,22 @@ export const messages = {
     'cta.title':
       'Bring us an idea, a workflow, or a system that needs to grow without compromising security or privacy.',
 
-    'ledger.metaTitle': 'Ledger — Personal finance, kept privately on your devices | spyglee',
+    'ledger.metaTitle':
+      'Ledger — See what’s really getting more expensive | spyglee',
     'ledger.metaDescription':
-      'Ledger is a personal finance app for income, expenses, budgets, on-device receipt scanning, and the prices of things you buy, synced privately through your own iCloud.',
-    'ledger.eyebrow': 'Personal finance',
+      'Scan your receipts and see how the prices you pay change. Ledger also keeps your budget and bills in one place, privately on your iPhone.',
+    'ledger.heroTitle': 'See what’s really getting more expensive.',
+    'ledger.storeNote': 'Free to download. Receipt scanning needs an iPhone that supports Apple Intelligence.',
+    'ledger.plans.title': 'Free, or Pro.',
+    'ledger.plans.free.title': 'Free',
+    'ledger.plans.free.text': 'Accounts, budgets, planned payments, CSV import and export, 10 receipt scans a month and 30 days of price history.',
+    'ledger.plans.pro.title': 'Ledger Pro',
+    'ledger.plans.pro.text': 'Unlimited receipt scans, full price history, your personal inflation rate and all statistics.',
+    'ledger.plans.pro.price': '€2.99 a month or €19.99 a year. New subscribers get the first month of the yearly plan free. Prices vary by country.',
     'ledger.lead':
-      'Ledger records income and expenses, plans what repeats, and shows what the things you buy actually cost. A receipt is read on the phone, and the transactions stay with you, synced only through your own iCloud.',
+      'Scan your receipts and see how the prices you pay change. Your budget and bills are there too. No sign-up, no ads, no tracking.',
     'ledger.screensEyebrow': 'Screens',
-    'ledger.screensTitle': 'Why ledger.',
+    'ledger.screensTitle': 'Why Ledger.',
     'ledger.why.eyebrow': 'The difference',
     'ledger.why.title': 'What other budgeting apps give up.',
     'ledger.why.privacy.title': 'Total privacy',
@@ -200,8 +208,8 @@ export const messages = {
     'ledger.screen.home': 'This month',
     'ledger.screen.homeAlt':
       'Ledger home screen with a spending chart, this month’s balance, and income and expense totals.',
-    'ledger.screen.expenses': 'Expenses',
-    'ledger.screen.expensesAlt': 'Ledger expenses screen with a search field and transactions grouped by day.',
+    'ledger.screen.receipt': 'Receipts',
+    'ledger.screen.receiptAlt': 'Ledger showing an expense with its photographed receipt and the items read from it.',
     'ledger.screen.budgets': 'Budgets',
     'ledger.screen.budgetsAlt': 'Ledger budgeting screen with a general limit and category budgets.',
     'ledger.screen.prices': 'Prices',
@@ -391,12 +399,20 @@ export const messages = {
     'cta.title':
       'Przynieś pomysł, proces albo system, który ma rosnąć bez kompromisów w bezpieczeństwie i prywatności.',
 
-    'ledger.metaTitle': 'Ledger — finanse osobiste, prywatnie na Twoich urządzeniach | spyglee',
+    'ledger.metaTitle':
+      'Ledger — Zobacz, co naprawdę drożeje | spyglee',
     'ledger.metaDescription':
-      'Ledger to aplikacja do finansów osobistych: przychody, wydatki, budżety, skanowanie paragonów na urządzeniu i ceny rzeczy, które kupujesz, synchronizowane prywatnie przez Twój iCloud.',
-    'ledger.eyebrow': 'Finanse osobiste',
+      'Skanuj paragony i sprawdzaj, jak zmieniają się ceny Twoich zakupów. Budżet i rachunki masz w tym samym miejscu, prywatnie na swoim iPhonie.',
+    'ledger.heroTitle': 'Zobacz, co naprawdę drożeje.',
+    'ledger.storeNote': 'Pobranie jest bezpłatne. Skanowanie paragonów wymaga iPhone’a obsługującego Apple Intelligence.',
+    'ledger.plans.title': 'Za darmo lub Pro.',
+    'ledger.plans.free.title': 'Za darmo',
+    'ledger.plans.free.text': 'Konta, budżety, planowane płatności, import i eksport CSV, 10 skanów paragonów miesięcznie i historia cen z ostatnich 30 dni.',
+    'ledger.plans.pro.title': 'Ledger Pro',
+    'ledger.plans.pro.text': 'Nielimitowane skanowanie paragonów, pełna historia cen, osobista stopa inflacji i wszystkie statystyki.',
+    'ledger.plans.pro.price': '2,99 € miesięcznie lub 19,99 € rocznie. Nowi subskrybenci mają pierwszy miesiąc planu rocznego za darmo. Ceny zależą od kraju.',
     'ledger.lead':
-      'Ledger zapisuje przychody i wydatki, planuje to, co się powtarza, i pokazuje, ile naprawdę kosztują rzeczy, które kupujesz. Paragon jest odczytywany w telefonie, a transakcje zostają przy Tobie, synchronizowane tylko przez Twój własny iCloud.',
+      'Skanuj paragony i sprawdzaj, jak zmieniają się ceny Twoich zakupów. Budżet i rachunki masz w tym samym miejscu. Bez rejestracji, reklam i śledzenia.',
     'ledger.screensEyebrow': 'Ekrany',
     'ledger.screensTitle': 'Dlaczego Ledger.',
     'ledger.why.eyebrow': 'Różnica',
@@ -424,8 +440,8 @@ export const messages = {
     'ledger.screen.home': 'Ten miesiąc',
     'ledger.screen.homeAlt':
       'Ekran główny Ledgera z wykresem wydatków, saldem tego miesiąca oraz sumami przychodów i wydatków.',
-    'ledger.screen.expenses': 'Wydatki',
-    'ledger.screen.expensesAlt': 'Ekran wydatków Ledgera z polem wyszukiwania i transakcjami pogrupowanymi według dnia.',
+    'ledger.screen.receipt': 'Paragony',
+    'ledger.screen.receiptAlt': 'Ledger pokazuje wydatek ze zdjęciem paragonu i odczytanymi z niego pozycjami.',
     'ledger.screen.budgets': 'Budżety',
     'ledger.screen.budgetsAlt': 'Ekran budżetów Ledgera z limitem ogólnym i budżetami kategorii.',
     'ledger.screen.prices': 'Ceny',
@@ -542,10 +558,10 @@ export const messages = {
     'peasy.f3': 'Praćenje prisutnosti',
     'peasy.f4': 'Usklađivanje članova u stvarnom vremenu',
     'ledger.label': 'Aplikacija za osobne financije',
-    'ledger.title': 'Rashodi, prihodi, proračuni i računi ostaju privatno na vašim uređajima i u vašem vlastitom iCloudu.',
+    'ledger.title': 'Rashodi, prihodi, budžeti i računi ostaju privatno na vašim uređajima i u vašem vlastitom iCloudu.',
     'ledger.text':
-      'Ledger pomaže bilježiti prihode i rashode na različitim računima, postavljati mjesečne proračune, planirati ponavljajuća plaćanja i grupirati potrošnju u zbirke. Skeniranje računa čita kupljene stvari na vašem uređaju, pa se cijene stvari koje kupujete mogu uspoređivati kroz vrijeme. Sve se usklađuje između iPhonea i iPada putem vašeg privatnog iClouda.',
-    'ledger.f1': 'Rashodi, prihodi i proračuni',
+      'Ledger pomaže bilježiti prihode i rashode na različitim računima, postavljati mjesečne budžete, planirati ponavljajuća plaćanja i grupirati potrošnju u zbirke. Skeniranje računa čita kupljene stvari na vašem uređaju, pa se cijene stvari koje kupujete mogu uspoređivati kroz vrijeme. Sve se usklađuje između iPhonea i iPada putem vašeg privatnog iClouda.',
+    'ledger.f1': 'Rashodi, prihodi i budžeti',
     'ledger.f2': 'Skeniranje računa na uređaju',
     'ledger.f3': 'Povijest cijena kroz vrijeme',
     'ledger.f4': 'Planirana i ponavljajuća plaćanja',
@@ -619,22 +635,30 @@ export const messages = {
     'cta.title':
       'Donesite ideju, tijek rada ili sustav koji treba rasti bez kompromisa u sigurnosti i privatnosti.',
 
-    'ledger.metaTitle': 'Ledger — osobne financije, privatno na vašim uređajima | spyglee',
+    'ledger.metaTitle':
+      'Ledger — Pogledajte što stvarno poskupljuje | spyglee',
     'ledger.metaDescription':
-      'Ledger je aplikacija za osobne financije: prihodi, rashodi, proračuni, čitanje računa na uređaju i cijene stvari koje kupujete, privatno usklađeno putem vašeg iClouda.',
-    'ledger.eyebrow': 'Osobne financije',
+      'Skenirajte račune i pratite kako se mijenjaju cijene koje plaćate. Tu su i budžet i redovita plaćanja, privatno na vašem iPhoneu.',
+    'ledger.heroTitle': 'Pogledajte što stvarno poskupljuje.',
+    'ledger.storeNote': 'Preuzimanje je besplatno. Za skeniranje računa treba iPhone koji podržava Apple Intelligence.',
+    'ledger.plans.title': 'Besplatno ili Pro.',
+    'ledger.plans.free.title': 'Besplatno',
+    'ledger.plans.free.text': 'Računi, budžeti, planirana plaćanja, uvoz i izvoz CSV-a, 10 skeniranja računa mjesečno i povijest cijena za zadnjih 30 dana.',
+    'ledger.plans.pro.title': 'Ledger Pro',
+    'ledger.plans.pro.text': 'Neograničeno skeniranje računa, cijela povijest cijena, osobna stopa inflacije i sva statistika.',
+    'ledger.plans.pro.price': '2,99 € mjesečno ili 19,99 € godišnje. Novim pretplatnicima prvi je mjesec godišnje pretplate besplatan. Cijene ovise o državi.',
     'ledger.lead':
-      'Ledger bilježi prihode i rashode, planira ono što se ponavlja i pokazuje koliko stvari koje kupujete stvarno koštaju. Račun se čita na telefonu, a transakcije ostaju kod vas, usklađene samo putem vašeg vlastitog iClouda.',
+      'Skenirajte račune i pratite kako se mijenjaju cijene koje plaćate. Tu su i budžet i redovita plaćanja. Bez registracije, oglasa i praćenja.',
     'ledger.screensEyebrow': 'Zasloni',
     'ledger.screensTitle': 'Zašto Ledger.',
     'ledger.why.eyebrow': 'Razlika',
-    'ledger.why.title': 'Čega se odriču druge aplikacije za proračun.',
+    'ledger.why.title': 'Čega se odriču druge aplikacije za budžet.',
     'ledger.why.privacy.title': 'Potpuna privatnost',
     'ledger.why.privacy.text':
       'Transakcije ostaju na vašim uređajima i u vašem privatnom iCloudu, koji ih usklađuje. Nema kopije na poslužitelju tvrtke spyglee i ne možemo ih vidjeti. Ledger se može zaključati biometrijom i zamutiti kad ga napustite, a CSV možete izvesti kad god želite vlastitu kopiju.',
     'ledger.why.design.title': 'Čisto, a ipak potpuno',
     'ledger.why.design.text':
-      'Mjesec je jedan grafikon, sa saldom u sredini. Računi, proračuni, planirana plaćanja i cijene s računa su tu, bez prenatrpanog zaslona.',
+      'Mjesec je jedan grafikon, sa saldom u sredini. Računi, budžeti, planirana plaćanja i cijene s računa su tu, bez prenatrpanog zaslona.',
     'ledger.why.stats.title': 'Statistika iz vaših vlastitih zapisa',
     'ledger.why.stats.text':
       'Prihodi naspram rashoda, ono što ste uštedjeli, kategorije koje uzimaju najviše i kako su se cijene mijenjale. Brojke dolaze iz vaših transakcija.',
@@ -652,10 +676,10 @@ export const messages = {
     'ledger.screen.home': 'Ovaj mjesec',
     'ledger.screen.homeAlt':
       'Početni zaslon Ledgera s grafikonom rashoda, saldom ovog mjeseca te ukupnim prihodima i rashodima.',
-    'ledger.screen.expenses': 'Rashodi',
-    'ledger.screen.expensesAlt': 'Zaslon rashoda Ledgera s poljem za pretragu i transakcijama grupiranim po danu.',
-    'ledger.screen.budgets': 'Proračuni',
-    'ledger.screen.budgetsAlt': 'Zaslon proračuna Ledgera s općim limitom i proračunima kategorija.',
+    'ledger.screen.receipt': 'Skeniranje računa',
+    'ledger.screen.receiptAlt': 'Ledger prikazuje trošak s fotografijom računa i stavkama pročitanima s njega.',
+    'ledger.screen.budgets': 'Budžeti',
+    'ledger.screen.budgetsAlt': 'Zaslon budžeta Ledgera s općim limitom i budžetima kategorija.',
     'ledger.screen.prices': 'Cijene',
     'ledger.screen.pricesAlt': 'Zaslon usporedbe cijena Ledgera s osobnom inflacijom i praćenim cijenama.',
     'ledger.feature.month.title': 'Mjesec na prvi pogled',
@@ -667,7 +691,7 @@ export const messages = {
     'ledger.feature.receipts.title': 'Kupljene stvari pročitane na vašem uređaju',
     'ledger.feature.receipts.text':
       'Fotografirajte račun ili podijelite fotografiju u Ledger. Prepoznavanje na uređaju čita trgovca, datum, ukupni iznos i svaku kupljenu stvar. Ništa se ne šalje na čitanje.',
-    'ledger.feature.budgets.title': 'Proračuni i planirana plaćanja',
+    'ledger.feature.budgets.title': 'Budžeti i planirana plaćanja',
     'ledger.feature.budgets.text':
       'Postavite opći mjesečni limit i limit za svaku kategoriju. Ledger vas obavještava kad rashodi dođu do crte. Planirana plaćanja ponavljaju se sama kad dođu na naplatu.',
     'ledger.feature.prices.title': 'Koliko stvari stvarno koštaju',
@@ -844,12 +868,20 @@ export const messages = {
     'cta.title':
       'Принесіть ідею, процес або систему, якій треба зростати без компромісів у безпеці та приватності.',
 
-    'ledger.metaTitle': 'Ledger — особисті фінанси, приватно на ваших пристроях | spyglee',
+    'ledger.metaTitle':
+      'Ledger — Дізнайтеся, що насправді дорожчає | spyglee',
     'ledger.metaDescription':
-      'Ledger — застосунок для особистих фінансів: доходи, витрати, бюджети, зчитування чеків на пристрої та ціни речей, які ви купуєте, з приватною синхронізацією через ваш iCloud.',
-    'ledger.eyebrow': 'Особисті фінанси',
+      'Скануйте чеки й стежте, як змінюються ціни на ваші покупки. Бюджет і рахунки теж тут, приватно на вашому iPhone.',
+    'ledger.heroTitle': 'Дізнайтеся, що насправді дорожчає.',
+    'ledger.storeNote': 'Завантаження безкоштовне. Для сканування чеків потрібен iPhone з підтримкою Apple Intelligence.',
+    'ledger.plans.title': 'Безкоштовно або Pro.',
+    'ledger.plans.free.title': 'Безкоштовно',
+    'ledger.plans.free.text': 'Рахунки, бюджети, заплановані платежі, імпорт і експорт CSV, 10 сканувань чеків на місяць та історія цін за останні 30 днів.',
+    'ledger.plans.pro.title': 'Ledger Pro',
+    'ledger.plans.pro.text': 'Необмежене сканування чеків, повна історія цін, особистий рівень інфляції та вся статистика.',
+    'ledger.plans.pro.price': '2,99 € на місяць або 19,99 € на рік. Для нових підписників перший місяць річної підписки безкоштовний. Ціни залежать від країни.',
     'ledger.lead':
-      'Ledger записує доходи та витрати, планує те, що повторюється, і показує, скільки насправді коштують речі, які ви купуєте. Чек зчитується на телефоні, а транзакції залишаються з вами й синхронізуються лише через ваш власний iCloud.',
+      'Скануйте чеки й стежте, як змінюються ціни на ваші покупки. Бюджет і рахунки теж тут. Без реєстрації, реклами й відстеження.',
     'ledger.screensEyebrow': 'Екрани',
     'ledger.screensTitle': 'Чому Ledger.',
     'ledger.why.eyebrow': 'Відмінність',
@@ -877,8 +909,8 @@ export const messages = {
     'ledger.screen.home': 'Цей місяць',
     'ledger.screen.homeAlt':
       'Головний екран Ledger із діаграмою витрат, сальдо цього місяця та сумами доходів і витрат.',
-    'ledger.screen.expenses': 'Витрати',
-    'ledger.screen.expensesAlt': 'Екран витрат Ledger із полем пошуку та транзакціями, згрупованими за днями.',
+    'ledger.screen.receipt': 'Чеки',
+    'ledger.screen.receiptAlt': 'Ledger показує витрату з фото чека та зчитаними з нього позиціями.',
     'ledger.screen.budgets': 'Бюджети',
     'ledger.screen.budgetsAlt': 'Екран бюджетів Ledger із загальним лімітом і бюджетами категорій.',
     'ledger.screen.prices': 'Ціни',

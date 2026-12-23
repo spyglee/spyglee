@@ -23,20 +23,18 @@ if (!template.includes('<div id="root"></div>')) {
 
 const homeDescription =
   'spyglee helps small and mid-sized businesses save time and cut manual work through custom software, Microsoft 365, automation, and AI solutions.';
+const ledgerTitle = 'Ledger — See what’s really getting more expensive';
 const ledgerDescription =
-  'Ledger is a personal finance app for income, expenses, budgets, on-device receipt scanning, and the prices of things you buy, synced privately through your own iCloud.';
+  'Scan your receipts and see how the prices you pay change. Ledger also keeps your budget and bills in one place, privately on your iPhone.';
 
 const ledgerSchema = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
   name: 'Ledger',
-  operatingSystem: 'iOS, Android',
+  operatingSystem: 'iOS',
   applicationCategory: 'FinanceApplication',
   url: 'https://spyglee.work/ledger',
-  installUrl: [
-    'https://apps.apple.com/app/bundleid/work.spyglee.ledger',
-    'https://play.google.com/store/apps/details?id=work.spyglee.ledger',
-  ],
+  installUrl: 'https://apps.apple.com/app/id6841939056',
   description: ledgerDescription,
   author: {
     '@type': 'Organization',
@@ -53,14 +51,15 @@ function ledgerDocument(html) {
   return html
     .replace(
       '<title>spyglee — Software, Automation &amp; AI for Growing Businesses</title>',
-      '<title>Ledger — Personal finance, kept privately on your device only | spyglee</title>',
+      `<title>${ledgerTitle} | spyglee</title>`,
     )
     .replaceAll(homeDescription, ledgerDescription)
+    .replaceAll('content="https://spyglee.work/og-image.png"', 'content="https://spyglee.work/og-ledger.png"')
     .replace('href="https://spyglee.work/"', 'href="https://spyglee.work/ledger"')
     .replaceAll('content="https://spyglee.work/"', 'content="https://spyglee.work/ledger"')
     .replaceAll(
       'content="spyglee — Software, Automation & AI for Growing Businesses"',
-      'content="Ledger — Personal finance, kept privately on your device only"',
+      `content="${ledgerTitle}"`,
     )
     .replace(
       /<script type="application\/ld\+json">[\s\S]*?<\/script>/,

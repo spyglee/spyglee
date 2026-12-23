@@ -6,16 +6,19 @@ import { useLanguage, useT } from '../i18n.jsx';
 import { legal } from '../legal.js';
 import './LedgerPage.css';
 
-// Install URLs for bundle id work.spyglee.ledger. The App Store listing is not
-// public yet, so this uses the bundle id until App Store Connect assigns a numeric id.
-const APP_STORE_URL = 'https://apps.apple.com/hr/app/ledger-money-budget/id6841939056';
+// No country in the App Store link, so each visitor gets their own country's store.
+const APP_STORE_URL = 'https://apps.apple.com/app/id6841939056';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=work.spyglee.ledger';
 
+// The free limits and Pro contents below are new in Ledger 1.1.
+// Set to true once 1.1 is live on the App Store.
+const SHOW_PLANS = false;
+
 const screens = [
-  { src: '/ledger/home.svg', id: 'home' },
-  { src: '/ledger/expenses.svg', id: 'expenses' },
-  { src: '/ledger/budgets.svg', id: 'budgets' },
-  { src: '/ledger/prices.svg', id: 'prices' },
+  { src: '/ledger/prices.webp', id: 'prices' },
+  { src: '/ledger/receipt.webp', id: 'receipt' },
+  { src: '/ledger/month.webp', id: 'home' },
+  { src: '/ledger/budgets.webp', id: 'budgets' },
 ];
 
 const reasons = [
@@ -27,6 +30,44 @@ const reasons = [
   { id: 'copy', icon: FileDown },
 ];
 const features = ['month', 'accounts', 'receipts', 'budgets', 'prices', 'privacy'];
+
+function StoreButton({ note }) {
+  const t = useT();
+  return (
+    <>
+      <div className="ledger-stores">
+        <a className="store-link" href={APP_STORE_URL} target="_blank" rel="noreferrer">
+          <img src="/app-store.svg" alt={t('ledger.store.apple')} />
+        </a>
+        {/* <a disabled className="store-link store-link-play" href={PLAY_STORE_URL} target="_blank" rel="noreferrer">
+          <img src="/google-play.png" alt={t('ledger.store.google')} />
+        </a>
+        <a>Coming soon</a> */}
+      </div>
+      {note ? <p className="ledger-note">{t('ledger.storeNote')}</p> : null}
+    </>
+  );
+}
+
+function Plans() {
+  const t = useT();
+  return (
+    <section className="section ledger-plans" aria-labelledby="ledger-plans-heading">
+      <div className="section-heading">
+        <h2 id="ledger-plans-heading">{t('ledger.plans.title')}</h2>
+      </div>
+      <div className="ledger-feature-grid">
+        {['free', 'pro'].map((plan) => (
+          <article className="ledger-feature" key={plan}>
+            <h3>{t(`ledger.plans.${plan}.title`)}</h3>
+            <p>{t(`ledger.plans.${plan}.text`)}</p>
+            {plan === 'pro' ? <p className="ledger-price">{t('ledger.plans.pro.price')}</p> : null}
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
 
 export function LedgerPage() {
   const t = useT();
@@ -50,18 +91,9 @@ export function LedgerPage() {
       <Nav home={false} />
       <header className="ledger-hero">
         <img className="ledger-mark" src="/ledger-logo.svg" alt="Ledger" />
-        <p className="eyebrow">{t('ledger.eyebrow')}</p>
-        <h1>{t('ledger.title')}</h1>
+        <h1>{t('ledger.heroTitle')}</h1>
         <p className="ledger-lead">{t('ledger.lead')}</p>
-        <div className="ledger-stores">
-          <a className="store-link" href={APP_STORE_URL} target="_blank" rel="noreferrer">
-            <img src="/app-store.svg" alt={t('ledger.store.apple')} />
-          </a>
-          {/* <a disabled className="store-link store-link-play" href={PLAY_STORE_URL} target="_blank" rel="noreferrer">
-            <img src="/google-play.png" alt={t('ledger.store.google')} />
-          </a>
-          <a>Coming soon</a> */}
-        </div>
+        <StoreButton note />
       </header>
 
       <section className="section ledger-gallery" aria-labelledby="ledger-screens-heading">
@@ -73,7 +105,7 @@ export function LedgerPage() {
           {screens.map((screen) => (
             <figure className="ledger-shot" key={screen.src}>
               <div className="ledger-phone">
-                <img src={screen.src} alt={t(`ledger.screen.${screen.id}Alt`)} />
+                <img src={screen.src} width="660" height="1363" alt={t(`ledger.screen.${screen.id}Alt`)} />
               </div>
               <figcaption>{t(`ledger.screen.${screen.id}`)}</figcaption>
             </figure>
@@ -116,6 +148,10 @@ export function LedgerPage() {
           ))}
         </div>
       </section>
+      {SHOW_PLANS ? <Plans /> : null}
+      <div className="ledger-end">
+        <StoreButton />
+      </div>
       <nav className="ledger-legal">
         <a href="/ledger/privacy">{legalText.privacy.title}</a>
         <a href="/ledger/terms">{legalText.terms.title}</a>

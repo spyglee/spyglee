@@ -35,6 +35,31 @@
   margin-top: 32px;
 }
 
+.ledger-note {
+  max-width: 520px;
+  margin: 16px auto 0;
+  color: #6e6e73;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.ledger-plans {
+  padding-top: 24px;
+}
+
+.ledger-feature .ledger-price {
+  margin-top: 14px;
+  color: #1d1d1f;
+}
+
+.ledger-end {
+  padding: 0 20px 72px;
+}
+
+.ledger-end .ledger-stores {
+  margin-top: 0;
+}
+
 .store-link {
   --store-h: 54px;
   display: block;
@@ -80,12 +105,7 @@
 }
 
 .ledger-phone {
-  overflow: hidden;
-  border-radius: 28px;
-  background: #f2f2f7;
-  box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, 0.08),
-    0 22px 50px rgba(0, 0, 0, 0.12);
+  filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.16));
 }
 
 .ledger-phone img {
@@ -179,7 +199,13 @@
     gap: 16px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
-    padding-bottom: 8px;
+    /* Room for the phone shadows, which a scrolling row would cut off. */
+    padding: 8px 12px 24px;
+    scroll-padding-inline: 12px;
+  }
+
+  .ledger-phone {
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.14));
   }
 
   .ledger-shot {
@@ -199,7 +225,27 @@
 @media (max-width: 620px) {
   .ledger-hero {
     width: min(100% - 24px, 480px);
-    padding-top: 28px;
+    padding-top: 16px;
+  }
+
+  .ledger-mark {
+    width: 220px;
+    margin-bottom: 14px;
+  }
+
+  .ledger-hero h1 {
+    margin-bottom: 14px;
+    font-size: 2.45rem;
+    line-height: 1.02;
+  }
+
+  .ledger-lead {
+    margin-top: 0;
+    font-size: 1.08rem;
+  }
+
+  .ledger-hero .ledger-stores {
+    margin-top: 20px;
   }
 
   .store-link {

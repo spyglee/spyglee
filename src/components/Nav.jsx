@@ -1,4 +1,5 @@
 import { useT } from '../i18n.jsx';
+import { LanguageSwitcher } from './LanguageSwitcher';
 import './Nav.css';
 
 export function Nav({ home = true }) {
@@ -20,6 +21,9 @@ export function Nav({ home = true }) {
         <a href={section('process')}>{t('nav.process')}</a>
         <a href={section('about')}>{t('nav.about')}</a>
         <a href={section('contact')}>{t('nav.contact')}</a>
+      </div>
+      <div className="nav-lang">
+        <LanguageSwitcher />
       </div>
     </nav>
   );
