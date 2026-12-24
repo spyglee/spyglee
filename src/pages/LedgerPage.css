@@ -7,10 +7,23 @@
   text-align: center;
 }
 
-.ledger-mark {
-  width: min(100%, 360px);
+/* The app icon with its name underneath, as on the iPhone Home Screen. */
+.ledger-app {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  color: #1d1d1f;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.ledger-app img {
+  display: block;
+  width: 124px;
   height: auto;
-  margin-bottom: 28px;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.2));
 }
 
 .ledger-hero h1 {
@@ -228,9 +241,14 @@
     padding-top: 16px;
   }
 
-  .ledger-mark {
-    width: 220px;
-    margin-bottom: 14px;
+  .ledger-app {
+    gap: 7px;
+    margin-bottom: 18px;
+    font-size: 0.95rem;
+  }
+
+  .ledger-app img {
+    width: 92px;
   }
 
   .ledger-hero h1 {

@@ -90,7 +90,10 @@ export function LedgerPage() {
     <main>
       <Nav home={false} />
       <header className="ledger-hero">
-        <img className="ledger-mark" src="/ledger-logo.svg" alt="Ledger" />
+        <div className="ledger-app">
+          <img src="/ledger/icon.webp" width="480" height="480" alt="" />
+          <span>Ledger</span>
+        </div>
         <h1>{t('ledger.heroTitle')}</h1>
         <p className="ledger-lead">{t('ledger.lead')}</p>
         <StoreButton note />
